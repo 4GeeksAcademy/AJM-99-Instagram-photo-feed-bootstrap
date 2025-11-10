@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><i class="fa-brands fa-instagram"></i>Instagram</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                </ul>
+                <form class="d-flex m-3 gap-4" role="search">
+                    <button type="button" class="btn btn-success h-100 rounded-1" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        Create a new post
+                    </button>
+                    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Create a new post</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Caption:
+                                    <textarea class="form-control mt-1" aria-label="With textarea" placeholder="Add the caption of your post here"></textarea>
+                                    <button class="btn btn-light border-light-subtle my-3" type="button" id="button-addon1"><i class="fa-solid fa-camera"></i></button>
+                                    <button class="btn btn-light border-light-subtle my-3" type="button" id="button-addon2"><i class="fa-solid fa-location-dot"></i></button>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                    <button type="button" class="btn btn-success">Publish</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fa-solid fa-gear"></i>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="#">Profile</a></li>
+                                <li><a class="dropdown-item" href="#">Accessibility</a></li>
+                                <li><a class="dropdown-item" href="#">Privacy and Data</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="#">Log out</a></li>
+                            </ul>
+                        </button>
+                    </div>
+                </form>
+                </div>
+            </div>
+        </nav>
+        <div class="container-fluid mt-2">
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item ms-auto" role="presentation">
+                    <button class="nav-link active" id="grid-tab" data-bs-toggle="tab" data-bs-target="#grid-tab-pane" type="button" role="tab" aria-controls="grid-tab-pane" aria-selected="true"><i class="fa-solid fa-table-cells"></i></button>
+                </li>
+                <li class="nav-item me-auto" role="presentation">
+                    <button class="nav-link" id="column-tab" data-bs-toggle="tab" data-bs-target="#column-tab-pane" type="button" role="tab" aria-controls="column-tab-pane" aria-selected="false"><i class="fa-solid fa-stop"></i></button>
+                </li>
+            </ul>
+            <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="grid-tab-pane" role="tabpanel" aria-labelledby="grid-tab" tabindex="0">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 p-2">
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/Roco.jpg">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 p-2">
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/Edimburgo.jpg">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 p-2">
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/DreamCar.jpg">
+                            </div>
+                        </div> 
+                        <div class="col-lg-4 col-md-6 p-2">
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/Argonaths.jpg">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 p-2">
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/SanBernardo.jpg">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 p-2">
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/CodAW.jpg">
+                            </div>
+                        </div>                       
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="column-tab-pane" role="tabpanel" aria-labelledby="column-tab" tabindex="0">
+                    <div class="col-lg-4 col-md-6 mx-auto py-3">
+                        <div class="card">
+                            <div class="card-header bg-white d-flex justify-content-between align-items-start">
+                                <h6>Say Hello to Roco!</h6>
+                                <small class="text-muted">08/12</small>
+                            </div>
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/Roco.jpg">
+                            </div>
+                            <div class="card-body">
+                                <h6>961.999 Likes</h6>
+                                <p class="card-text">I am very proud to introduce you to my best friend, Roco. He's the best!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mx-auto py-3">
+                        <div class="card">
+                            <div class="card-header bg-white d-flex justify-content-between align-items-start">
+                                <h6>Edinburgh</h6>
+                                <small class="text-muted">02/13</small>
+                            </div>
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/Edimburgo.jpg">
+                            </div>
+                            <div class="card-body">
+                                <h6>54.943 Likes</h6>
+                                <p class="card-text">What an incredible place! There's no doubt about it, I plan to return soon and... who knows... maybe even move here. I recommend it 100%.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mx-auto py-3">
+                        <div class="card">
+                            <div class="card-header bg-white d-flex justify-content-between align-items-start">
+                                <h6>Maybe some day</h6>
+                                <small class="text-muted">11/10</small>
+                            </div>
+                            <div class="ratio ratio-1x1">
+                                <img class="w-100 h-100 object-fit-cover" src="images/DreamCar.jpg">
+                            </div>
+                            <div class="card-body">
+                                <h6>348.943 Likes</h6>
+                                <p class="card-text">I'm sure I can't right now, but hopefully someday I'll be able to buy an Acura NSX.</p>
+                            </div>                               
+                        </div>
+                    </div>                        
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>
